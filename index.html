@@ -77,4 +77,25 @@
       "코가 고우", "소마 요시노", "우다가와 료", "마바시",
       "사와타리(블리치)", "우가키", "란타오", "리린(블리치)",
       "쿠로우도", "노바(블리치)", "이치노세 마키", "아마가이 슈스케",
-      "키부네 마코토",
+      "키부네 마코토", "쿠치키 코우가", "이나바 카게로우자", "오코 유시마",
+      "쿠죠 노조미",
+
+      // 10. 내면의 존재 · 참백도 실체화
+      "참월(블리치)", "화이트(블리치)", "무라마사(블리치)", "천본앵",
+      "빙륜환", "수백설", "사미환", "회묘",
+      "비매", "화천광골", "쌍어리", "신창",
+      "류인약화", "소쇄지장", "풍사", "차륜",
+      "작봉", "귀등환", "유리색공작", "엄령환",
+      "육우적"
+    ];
+
+    const picked = characters[Math.floor(Math.random() * characters.length)];
+    const targetUrl = `https://namu.wiki/w/${encodeURIComponent(picked)}`;
+
+    window.location.replace(targetUrl);
+  </script>
+</head>
+<body style="background:#0b0b0e; color:#f4f4f6; font-family:sans-serif; display:flex; justify-content:center; align-items:center; height:100vh; margin:0;">
+  <p>운명의 블리치 캐릭터로 이동 중입니다...</p>
+</body>
+</html>
